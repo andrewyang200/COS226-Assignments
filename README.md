@@ -16,6 +16,6 @@ This repository collects my assignment work in one place. Each top-level folder 
 
 ## Notes
 
-- Official assignment list: https://www.cs.princeton.edu/courses/archive/spring25/cos226/assignments.php
+- Official assignment list: https://www.cs.princeton.edu/courses/archive/spring23/cos226/assignments.php
 - Some assignment folders include their own starter files and assignment-specific notes.
 - This repository is for personal coursework archival purposes. If you are currently taking COS 226 or a similar course, please do not copy code from this repository.
